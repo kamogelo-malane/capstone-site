@@ -352,3 +352,16 @@ header {
 .nav-link:focus {
   background-color: #9E1B32;
 }
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  padding: 1rem 2rem;
+}
+
+.project-card {
+  border: 2px solid #3a3a3a;
+  border-top: 6px solid #9E1B32;
+  padding: 1rem;
+}

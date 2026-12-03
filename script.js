@@ -67,3 +67,21 @@ if (darkToggle) {
     document.body.classList.toggle("dark");
   });
 }
+
+const projects = [
+  { title: "Bank System Database", description: "A bank and ATM simulation built with Python and SQLite." },
+  { title: "Bio Page", description: "My personal bio page built with HTML and CSS." },
+  { title: "Accessible Bio Page", description: "The bio page improved for keyboard use, contrast and alt text." },
+  { title: "Grid Gallery", description: "An image gallery laid out with CSS Grid." }
+];
+
+const grid = document.querySelector("#projectGrid");
+
+if (grid) {
+  projects.forEach(function (project) {
+    const card = document.createElement("article");
+    card.className = "project-card";
+    card.innerHTML = "<h2>" + project.title + "</h2><p>" + project.description + "</p>";
+    grid.appendChild(card);
+  });
+}
