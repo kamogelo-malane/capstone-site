@@ -327,3 +327,28 @@ button:focus {
 
 .project-card h2 { color: #ffffff; }
 .project-card h3 { color: #ffb3c1; }
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  color: #3a3a3a;
+}
+
+header {
+  background-color: #3a3a3a;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+}
+
+.nav-link {
+  color: #ffffff;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+}
+
+.nav-link:hover,
+.nav-link:focus {
+  background-color: #9E1B32;
+}
