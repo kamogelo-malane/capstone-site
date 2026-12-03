@@ -365,3 +365,18 @@ header {
   border-top: 6px solid #9E1B32;
   padding: 1rem;
 }
+
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .project-grid {
+    padding: 1rem;
+  }
+
+  form {
+    padding: 1rem;
+  }
+}
